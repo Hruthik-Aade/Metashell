@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "metashell"
+version = "2.7.0"
+description = "A macOS-first terminal UI for Metasploit Framework workflows."
+readme = "metashell/README.md"
+requires-python = ">=3.9"
+authors = [
+  { name = "hruthik_aade" }
+]
+dependencies = [
+  "textual>=0.47.0",
+  "rich>=13.0.0",
+  "pymetasploit3>=1.0.3",
+  "defusedxml>=0.7.0",
+]
+
+[project.scripts]
+metashell = "metashell.__main__:main"
+metashell-install = "scripts.install:main"
+metashell-doctor = "scripts.doctor:main"
+
+[tool.setuptools.packages.find]
+include = ["metashell*", "scripts*"]
+
+[tool.setuptools.package-data]
+metashell = ["*.tcss"]

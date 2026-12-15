@@ -1,0 +1,356 @@
+Screen {
+    background: #080808;
+    color: #efefef;
+}
+
+Header {
+    background: #0d0d0d;
+    color: #d94b4b;
+    text-style: bold;
+    height: 1;
+}
+
+Footer {
+    background: #0d0d0d;
+    color: #5d5d5d;
+    height: 1;
+}
+
+#status_row {
+    height: 2;
+    background: #101010;
+    border-bottom: solid #1c1c1c;
+}
+
+#status_bar {
+    width: 1fr;
+}
+
+#open_settings {
+    min-width: 3;
+    width: 5;
+    height: 2;
+    margin-right: 0;
+    background: #111111;
+    color: #9a9a9a;
+    border-left: solid #1f1f1f;
+    border-bottom: none;
+}
+
+#open_settings:hover {
+    background: #161616;
+    color: #f0f0f0;
+}
+
+#open_settings:focus {
+    background: #191919;
+    color: #ffffff;
+    border: none;
+}
+
+StatusBar {
+    height: 2;
+    background: #101010;
+    padding: 0 1;
+    color: #9a9a9a;
+}
+
+TabbedContent {
+    height: 1fr;
+}
+
+TabbedContent > Tabs {
+    background: #0b0b0b;
+    border-bottom: solid #161616;
+    padding: 0 1;
+}
+
+TabbedContent > Tabs > Tab {
+    color: #5f5f5f;
+    padding: 0 2;
+}
+
+TabbedContent > Tabs > Tab:hover {
+    color: #cfcfcf;
+    background: #131313;
+}
+
+TabbedContent > Tabs > Tab.-active {
+    color: #ff4d4d;
+    background: #161010;
+    text-style: bold;
+    border-bottom: tall #8d2525;
+}
+
+TabPane {
+    padding: 0 1;
+    background: #080808;
+}
+
+.phead {
+    height: auto;
+    align: left middle;
+    background: #111111;
+    border-bottom: solid #1e1e1e;
+    padding: 1 1;
+}
+
+.ptitle {
+    color: #d94848;
+    text-style: bold;
+    width: 1fr;
+    content-align: left middle;
+    padding: 0 1;
+}
+
+Button {
+    margin-right: 1;
+    min-width: 10;
+    background: #1a1a1a;
+    color: #ededed;
+    text-style: bold;
+    border: round #232323;
+}
+
+Button > .button--label {
+    background: transparent;
+}
+
+Button:hover {
+    background: #232323;
+    color: #ffffff;
+    border: round #303030;
+}
+
+Button:focus {
+    background: #241616;
+    color: #ffffff;
+    border: round #8f2c2c;
+}
+
+Button.-success {
+    background: #173a1a;
+    color: #ffffff;
+    border: round #295d2d;
+}
+
+Button.-success:hover {
+    background: #1d4822;
+    border: round #32753a;
+}
+
+Button.-primary {
+    background: #162b44;
+    color: #ffffff;
+    border: round #2d5277;
+}
+
+Button.-primary:hover {
+    background: #1c3552;
+    border: round #3c6b99;
+}
+
+Button.-warning {
+    background: #483717;
+    color: #ffffff;
+    border: round #775b22;
+}
+
+Button.-warning:hover {
+    background: #56421b;
+    border: round #9b762d;
+}
+
+Button.-error {
+    background: #4d1919;
+    color: #ffffff;
+    border: round #7f2b2b;
+}
+
+Button.-error:hover {
+    background: #5b1e1e;
+    border: round #a53737;
+}
+
+.primary-action {
+    min-width: 14;
+}
+
+.tbtn {
+    color: #6d6d6d;
+    margin-right: 1;
+}
+
+.tbtn:hover {
+    color: #d0d0d0;
+}
+
+.tbtn-active {
+    color: #ff4d4d;
+    background: #181010;
+    text-style: bold;
+}
+
+.tbar {
+    height: auto;
+    align: left middle;
+    padding: 1 0;
+}
+
+.tagrow {
+    height: auto;
+    align: left middle;
+    padding: 1 0;
+}
+
+.tbar Input {
+    width: 1fr;
+}
+
+Input {
+    background: #141414;
+    border: tall #2b2b2b;
+    color: #f0f0f0;
+    height: auto;
+}
+
+Input:focus {
+    border: tall #bb3d3d;
+    color: #ffffff;
+}
+
+Input > .input--placeholder {
+    color: #676767;
+}
+
+Select {
+    background: #141414;
+    border: tall #2b2b2b;
+    color: #f0f0f0;
+}
+
+Select:focus {
+    border: tall #bb3d3d;
+    color: #ffffff;
+}
+
+#cinput {
+    margin-top: 1;
+    height: auto;
+}
+
+DataTable {
+    height: 1fr;
+    background: #0d0d0d;
+    border: solid #1a1a1a;
+}
+
+DataTable > .datatable--header {
+    background: #140909;
+    color: #d94848;
+    text-style: bold;
+}
+
+DataTable > .datatable--cursor {
+    background: #231414;
+    color: #ffffff;
+}
+
+DataTable > .datatable--hover {
+    background: #171111;
+}
+
+RichLog {
+    height: 1fr;
+    background: #060606;
+    border: solid #181818;
+    padding: 0 1;
+}
+
+TextArea {
+    height: 1fr;
+    background: #101010;
+    border: solid #1d1d1d;
+    color: #ededed;
+}
+
+Markdown {
+    height: 1fr;
+    background: #101010;
+    border: solid #1d1d1d;
+    color: #ededed;
+    padding: 1 2;
+}
+
+.dbox {
+    height: auto;
+    min-height: 2;
+    background: #0e0e0e;
+    border-top: solid #1a1a1a;
+    color: #7a7a7a;
+    padding: 1 2;
+    content-align: left middle;
+}
+
+.frow {
+    height: auto;
+    align: left middle;
+    padding: 0 0 1 0;
+}
+
+.frow Input {
+    width: 1fr;
+}
+
+.flbl {
+    width: 10;
+    color: #8a8a8a;
+    content-align: left middle;
+}
+
+.surface-panel {
+    background: #0f0f0f;
+    border: solid #1e1e1e;
+}
+
+.surface-raised {
+    background: #121212;
+    border: round #232323;
+}
+
+.surface-danger {
+    background: #160d0d;
+    border: round #632424;
+}
+
+.summary-strip {
+    height: auto;
+    padding: 1 2;
+    background: #111111;
+    border: solid #1b1b1b;
+    color: #d8d8d8;
+}
+
+.summary-chip {
+    height: auto;
+    background: #151515;
+    border: round #242424;
+    color: #bdbdbd;
+    padding: 0 1;
+}
+
+ModulesTab LoadingIndicator {
+    height: 1fr;
+    color: #d94848;
+}
+
+.vuln-critical { color: #ff4a4a; text-style: bold; }
+.vuln-high     { color: #ff8a3d; text-style: bold; }
+.vuln-medium   { color: #f6d46a; }
+.vuln-low      { color: #69d17a; }
+.vuln-info     { color: #61b8ff; }
+
+.ae-success { color: #60d36b; text-style: bold; }
+.ae-failed  { color: #ff5c5c; }
+.ae-running { color: #ffd46a; text-style: bold; }
+.ae-pending { color: #8a8a8a; }

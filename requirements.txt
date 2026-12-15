@@ -1,0 +1,4 @@
+textual>=0.47.0
+rich>=13.0.0
+pymetasploit3>=1.0.3
+defusedxml>=0.7.0
